@@ -136,9 +136,9 @@ livraison/
 
 ## 👥 Équipe
 
-- TODO Prénom [Renouf](https://github.com/TODO)
-- TODO Prénom [Hryhorian](https://github.com/TODO)
-- TODO Prénom [Chabaud](https://github.com/TODO)
-- TODO Prénom [Mottier](https://github.com/TODO)
+- Renouf Jules
+- Hryhorian Vitalii
+- Chabaud Néo
+- Mottier Enzo
 
 Projet réalisé dans le cadre de la Licence Informatique, Université de Caen Normandie.
