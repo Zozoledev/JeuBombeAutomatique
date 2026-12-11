@@ -9,7 +9,7 @@
 ![Tests](https://img.shields.io/badge/tests-120%20JUnit%205-brightgreen)
 ![Unicaen](https://img.shields.io/badge/Unicaen-L3%20Informatique-green)
 
-![Démo](docs/demo.gif)
+![Démo](doc/demo.gif)
 
 </div>
 
